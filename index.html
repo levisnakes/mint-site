@@ -18,9 +18,9 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--deep);color:#f1fff7;font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:"Pixelify Sans",ui-monospace,monospace;font-weight:600;line-height:1.05;margin:0}
-.top{min-height:min(92svh,860px);padding:clamp(32px,7vh,72px) var(--pad);background:linear-gradient(100deg,#2a1838e0,#2a183890 38%,#2a183800 68%),url(harbour.jpg) 62% 50%/cover}
-h1{font-size:clamp(56px,11vw,116px);text-shadow:0 5px 0 #2a1838}
-.top p{max-width:25ch;font-size:clamp(20px,2.4vw,26px);line-height:1.35;margin:18px 0 28px;text-shadow:0 1px 8px #2a1838}
+.top{min-height:min(92svh,860px);padding:clamp(32px,7vh,72px) var(--pad);background:linear-gradient(100deg,#0b2036d9,#0b203680 32%,#0b203600 56%),url(base.jpg) 0 50%/cover}
+h1{font-size:clamp(56px,11vw,116px);text-shadow:0 5px 0 #0b2036}
+.top p{max-width:25ch;font-size:clamp(20px,2.4vw,26px);line-height:1.35;margin:18px 0 28px;text-shadow:0 1px 8px #0b2036}
 .join{display:inline-block;padding:17px 28px;background:var(--gold);color:#2b1a00;font-weight:700;font-size:20px;text-decoration:none;box-shadow:0 6px 0 #a35705}
 a.join:hover{background:#ffd95f}a.join:active{transform:translateY(4px);box-shadow:0 2px 0 #a35705}
 a:focus-visible{outline:3px solid #fff;outline-offset:4px}
@@ -28,12 +28,16 @@ a:focus-visible{outline:3px solid #fff;outline-offset:4px}
 h2{font-size:clamp(32px,5vw,48px)}
 ol{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px 44px}
 li b{display:block;font-size:21px;line-height:1.3;margin-bottom:4px}
-.do{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
-.do div{padding:clamp(40px,6vw,76px) var(--pad)}
-.do p{max-width:44ch;margin:18px 0 0}
-.do img{width:100%;height:100%;object-fit:cover;display:block}
+.do{padding:clamp(40px,6vw,76px) var(--pad)}
+.row{display:flex;gap:clamp(16px,2.4vw,32px);margin-top:clamp(26px,3vw,40px)}
+figure{margin:0;flex:var(--a) 1 0}
+figure img{display:block;width:100%;height:auto}
+figcaption{padding-top:12px;max-width:46ch}
+figcaption b{display:block;font-size:21px;line-height:1.3}
+.start{min-height:min(76svh,680px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:48px var(--pad);background:linear-gradient(100deg,#2a1838e8,#2a1838a0 36%,#2a183800 66%),url(harbour.jpg) 62% 50%/cover}
+.start p{max-width:36ch;font-size:20px;margin:14px 0 26px}
 footer{background:#041c19;padding:26px var(--pad);font-size:14px;color:#b6d8c9}
-@media(max-width:760px){.do{grid-template-columns:minmax(0,1fr)}.do img{height:auto}.top{background-position:0 0,60% 50%;background-image:linear-gradient(#2a1838d0,#2a183870 50%,#2a183800 75%),url(harbour.jpg)}}
+@media(max-width:760px){.row{flex-direction:column;gap:28px}.top{background-position:0 0,64% 50%;background-image:linear-gradient(#0b2036c8,#0b203660 42%,#0b203600 62%),url(base.jpg)}.start{justify-content:flex-start;background-position:0 0,58% 50%;background-image:linear-gradient(#2a1838f0,#2a1838c0 38%,#2a183800 66%),url(harbour.jpg)}}
 </style>
 </head>
 <body>
@@ -43,6 +47,21 @@ footer{background:#041c19;padding:26px var(--pad);font-size:14px;color:#b6d8c9}
 <a class="join" href="https://discord.gg/V5CuSvNWSw">Join the Discord</a>
 </header>
 <main>
+<section class="do">
+<h2>What you do here</h2>
+<div class="row">
+<figure style="--a:1.818"><img src="factory.jpg" width="1400" height="770" loading="lazy" alt="A tall Create factory with big crushing wheels, belts and chain conveyors"><figcaption><b>Build a factory</b>Belts, gears and machines from the Create mod.</figcaption></figure>
+<figure style="--a:0.738"><img src="land.jpg" width="602" height="816" loading="lazy" alt="A player's base seen from above on the map, with a green line around their land"><figcaption><b>Claim your land</b>Nobody else can build there or open your chests.</figcaption></figure>
+</div>
+<div class="row">
+<figure style="--a:1.958"><img src="farm.jpg" width="1400" height="715" loading="lazy" alt="Packages riding a belt across a big field of crops"><figcaption><b>Sell what you make</b>Put it in the shop. Other players buy it with coins.</figcaption></figure>
+<figure style="--a:1.635"><img src="ship.jpg" width="1200" height="734" loading="lazy" alt="A homemade airship tilting over a green valley"><figcaption><b>Fly your own ship</b>Build it from blocks, then take off in it.</figcaption></figure>
+</div>
+<div class="row">
+<figure style="--a:1.412"><img src="house.jpg" width="1100" height="779" loading="lazy" alt="A tall wooden house with vines and lanterns next to a farm"><figcaption><b>Make a home</b>Alone, or in a company with friends.</figcaption></figure>
+<figure style="--a:1.765"><img src="cherry.jpg" width="1200" height="680" loading="lazy" alt="A pink cherry wood house lit by torches at night"><figcaption><b>Build it your way</b>It's a peaceful server. Pick a spot and make it yours.</figcaption></figure>
+</div>
+</section>
 <section class="how">
 <h2>How to join</h2>
 <ol>
@@ -51,13 +70,10 @@ footer{background:#041c19;padding:26px var(--pad);font-size:14px;color:#b6d8c9}
 <li><b>Hop on</b>Open the pack and play. It keeps itself up to date.</li>
 </ol>
 </section>
-<section class="do">
-<div>
-<h2>What you do here</h2>
-<p>It's a peaceful Minecraft Java server with the Create mod. Belts, trains and flying ships all work.</p>
-<p>Put your goods up in the shop and other players buy them with coins. Take contracts, claim land, and grow your company.</p>
-</div>
-<img src="dock.jpg" width="1400" height="900" alt="The harbour at spawn, with a wooden dock, a sailing boat and a lighthouse">
+<section class="start">
+<h2>You start here</h2>
+<p>This is the harbour at spawn. Come say hi.</p>
+<a class="join" href="https://discord.gg/V5CuSvNWSw">Join the Discord</a>
 </section>
 </main>
 <footer>Mint SMP is a fan server. Not an official Minecraft product, and not approved by or associated with Mojang or Microsoft.</footer>
